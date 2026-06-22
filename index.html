@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ====== SEO ====== -->
+  <title>Proton CRM — Atendimento e Vendas no WhatsApp com IA</title>
+  <meta name="description" content="Proton CRM é a plataforma de atendimento e vendas no WhatsApp com IA: multiatendimento, automação, disparos em massa e métricas em tempo real. Centralize seu time em um único número." />
+  <meta name="theme-color" content="#243EFF" />
+  <link rel="icon" type="image/png" href="images/PROTON%20-%20ICONE.png" />
+
+  <!-- ====== Open Graph / Social ====== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Proton CRM — Atendimento e Vendas no WhatsApp com IA" />
+  <meta property="og:description" content="Centralize o atendimento, distribua conversas entre atendentes, dispare campanhas e venda mais com IA — tudo no WhatsApp." />
+  <meta property="og:locale" content="pt_BR" />
+  <!-- [TROCAR] Troque pela imagem de compartilhamento final (1200x630). Usando a logo como provisório. -->
+  <meta property="og:image" content="images/PROTON%20CRM%20-%20LOGO%202.png" />
+  <meta property="og:url" content="https://protoncrm.com.br" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- ====== Fontes (Google Fonts, display=swap) ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ====== Ícones (Lucide via CDN) ====== -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ============================================================= -->
+  <!-- NAVBAR                                                          -->
+  <!-- ============================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="logo" aria-label="Proton CRM - Início">
+        <img src="images/PROTON%20-%20ICONE.png" alt="Proton CRM" class="logo__img" width="34" height="34" />
+        <span class="logo__text">Proton<span class="logo__accent">&nbsp;CRM</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list" id="navList">
+          <li><a href="#inicio" class="nav__link">Início</a></li>
+          <li><a href="#recursos" class="nav__link">Recursos</a></li>
+          <li><a href="#como-funciona" class="nav__link">Como funciona</a></li>
+          <li><a href="#planos" class="nav__link">Planos</a></li>
+          <li><a href="#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <!-- [TROCAR WHATSAPP] -->
+        <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary btn--sm" target="_blank" rel="noopener">Começar Agora</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Navegação mobile">
+        <a href="#inicio" class="mobile-menu__link">Início</a>
+        <a href="#recursos" class="mobile-menu__link">Recursos</a>
+        <a href="#como-funciona" class="mobile-menu__link">Como funciona</a>
+        <a href="#planos" class="mobile-menu__link">Planos</a>
+        <a href="#faq" class="mobile-menu__link">FAQ</a>
+        <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary mobile-menu__cta" target="_blank" rel="noopener">Começar Agora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================= -->
+    <!-- HERO                                                            -->
+    <!-- ============================================================= -->
+    <section class="hero" id="inicio">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="badge-pill">
+            <span class="badge-pill__dot"></span>
+            API Oficial do WhatsApp + IA
+          </span>
+          <!-- [COPY OFICIAL] Headline do hero -->
+          <h1 class="hero__title">
+            Venda e atenda no <span class="text-gradient">WhatsApp com IA</span>, sem perder nenhum cliente
+          </h1>
+          <p class="hero__subtitle">
+            O Proton CRM centraliza seu atendimento em um único número, distribui conversas entre vários atendentes, dispara campanhas em massa e usa IA para vender 24 horas por dia.
+          </p>
+
+          <div class="hero__ctas">
+            <!-- [TROCAR WHATSAPP] -->
+            <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+              Começar Agora
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <!-- [TROCAR WHATSAPP] -->
+            <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--ghost btn--lg" target="_blank" rel="noopener">Falar com especialista</a>
+          </div>
+
+          <ul class="hero__trust">
+            <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Meta Business Partner</li>
+            <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Conformidade LGPD</li>
+            <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> API Oficial do WhatsApp</li>
+          </ul>
+        </div>
+
+        <!-- Mockup de conversa do WhatsApp (placeholder ilustrativo em puro HTML/CSS) -->
+        <div class="hero__visual reveal">
+          <div class="phone" role="img" aria-label="Ilustração de uma conversa de atendimento no WhatsApp">
+            <div class="phone__header">
+              <span class="phone__avatar" aria-hidden="true"><img src="images/PROTON%20-%20ICONE%20-%20BRANCO.png" alt="" width="22" height="22" /></span>
+              <div class="phone__contact">
+                <strong>Proton CRM • Atendimento</strong>
+                <span>online agora</span>
+              </div>
+            </div>
+            <div class="phone__chat">
+              <div class="bubble bubble--in">Olá! Gostaria de saber mais sobre os planos 😊</div>
+              <div class="bubble bubble--out">Claro! Sou a IA do Proton CRM 🤖 Posso te mostrar o plano ideal em segundos.</div>
+              <div class="bubble bubble--in">Perfeito, quero vender mais pelo WhatsApp.</div>
+              <div class="bubble bubble--out">Ótima escolha! Vou te conectar com um especialista agora mesmo ✅</div>
+              <div class="bubble bubble--typing" aria-label="digitando"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="hero__floating hero__floating--1">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            <div><strong>+35%</strong><span>conversão</span></div>
+          </div>
+          <div class="hero__floating hero__floating--2">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <div><strong>24h</strong><span>online</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- PROVA SOCIAL                                                    -->
+    <!-- ============================================================= -->
+    <section class="social-proof reveal" aria-label="Empresas que confiam no Proton CRM">
+      <div class="container">
+        <p class="social-proof__title">Empresas que confiam no Proton CRM</p>
+        <div class="social-proof__logos">
+          <!-- [LOGOS] Substitua cada bloco por <img src="assets/cliente-X.svg" alt="Nome do cliente"> -->
+          <div class="logo-placeholder">LOGO</div>
+          <div class="logo-placeholder">LOGO</div>
+          <div class="logo-placeholder">LOGO</div>
+          <div class="logo-placeholder">LOGO</div>
+          <div class="logo-placeholder">LOGO</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- RECURSOS / BENEFÍCIOS                                           -->
+    <!-- ============================================================= -->
+    <section class="section" id="recursos">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Recursos</span>
+          <h2 class="section__title">Tudo o que seu time precisa para vender no WhatsApp</h2>
+          <p class="section__subtitle">Uma plataforma completa de atendimento, automação e inteligência artificial.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- [COPY OFICIAL] textos dos recursos -->
+          <article class="feature-card reveal">
+            <span class="feature-card__icon"><i data-lucide="users-round"></i></span>
+            <h3>Multiatendimento</h3>
+            <p>Vários atendentes em um único número, com distribuição inteligente de conversas e histórico unificado.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon"><i data-lucide="sparkles"></i></span>
+            <h3>IA generativa</h3>
+            <p>Respostas automáticas, qualificação de leads e sugestões inteligentes que aceleram cada conversa.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon"><i data-lucide="send"></i></span>
+            <h3>Disparos em massa</h3>
+            <p>Envie pushs e mensagens segmentadas para milhares de contatos com poucos cliques.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon"><i data-lucide="megaphone"></i></span>
+            <h3>Módulo Campanha</h3>
+            <p>Crie, agende e acompanhe campanhas completas direto da plataforma, do disparo à conversão.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon"><i data-lucide="layout-dashboard"></i></span>
+            <h3>Proton Teams</h3>
+            <p>Organize equipes, filas e permissões para escalar o atendimento sem perder o controle.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-card__icon"><i data-lucide="bar-chart-3"></i></span>
+            <h3>Métricas em tempo real</h3>
+            <p>Painéis com conversões, tempo de resposta e desempenho de cada atendente, ao vivo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- COMO FUNCIONA                                                   -->
+    <!-- ============================================================= -->
+    <section class="section section--alt" id="como-funciona">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2 class="section__title">Comece a vender em 4 passos</h2>
+          <p class="section__subtitle">Da conexão do número às métricas, tudo simples e rápido.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__number">1</span>
+            <h3>Conecte seu número</h3>
+            <p>Integração com a API Oficial do WhatsApp em minutos, com onboarding guiado.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">2</span>
+            <h3>Monte seu time</h3>
+            <p>Cadastre atendentes, gestores e filas com o Proton Teams.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">3</span>
+            <h3>Atenda e venda com IA</h3>
+            <p>Deixe a IA qualificar e responder, enquanto seu time foca no fechamento.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__number">4</span>
+            <h3>Acompanhe métricas</h3>
+            <p>Monitore resultados em tempo real e otimize suas campanhas.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- RESULTADOS / MÉTRICAS                                           -->
+    <!-- ============================================================= -->
+    <section class="section">
+      <div class="container">
+        <div class="metrics reveal">
+          <!-- [TROCAR] números reais -->
+          <div class="metric">
+            <strong class="metric__value text-gradient">+35%</strong>
+            <span class="metric__label">de conversão em vendas</span>
+          </div>
+          <div class="metric">
+            <strong class="metric__value text-gradient">24h</strong>
+            <span class="metric__label">de atendimento com IA</span>
+          </div>
+          <div class="metric">
+            <strong class="metric__value text-gradient">5.000+</strong>
+            <span class="metric__label">empresas atendidas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- PLANOS                                                          -->
+    <!-- ============================================================= -->
+    <section class="section section--alt" id="planos">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Planos</span>
+          <h2 class="section__title">Planos Proton CRM</h2>
+          <p class="section__subtitle">(a partir de 3 meses)</p>
+        </div>
+
+        <div class="plans">
+          <!-- ===== Plano Básico ===== -->
+          <article class="plan reveal">
+            <span class="plan__icon"><i data-lucide="rocket"></i></span>
+            <h3 class="plan__name">Básico</h3>
+            <p class="plan__from">a partir de</p>
+            <p class="plan__price">R$ 349<span class="plan__period">/mês</span></p>
+            <p class="plan__onboarding">+ onboarding</p>
+            <ul class="plan__features">
+              <li><i data-lucide="check"></i> 1 Número</li>
+              <li><i data-lucide="check"></i> 1 Gestor</li>
+              <li><i data-lucide="check"></i> 2 Atendentes</li>
+            </ul>
+            <!-- [TROCAR WHATSAPP] -->
+            <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--outline plan__cta" target="_blank" rel="noopener">Começar Agora</a>
+          </article>
+
+          <!-- ===== Plano Intermediário (Mais Popular) ===== -->
+          <article class="plan plan--featured reveal">
+            <span class="plan__badge">Mais Popular</span>
+            <span class="plan__icon"><i data-lucide="zap"></i></span>
+            <h3 class="plan__name">Intermediário</h3>
+            <p class="plan__from">a partir de</p>
+            <p class="plan__price">R$ 589<span class="plan__period">/mês</span></p>
+            <p class="plan__onboarding">+ onboarding</p>
+            <ul class="plan__features">
+              <li><i data-lucide="check"></i> 1 Número</li>
+              <li><i data-lucide="check"></i> 1 Gestor</li>
+              <li><i data-lucide="check"></i> 5 Atendentes</li>
+              <li><i data-lucide="check"></i> 300 pushs</li>
+              <li><i data-lucide="check"></i> Proton Teams</li>
+            </ul>
+            <!-- [TROCAR WHATSAPP] -->
+            <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary plan__cta" target="_blank" rel="noopener">Começar Agora</a>
+          </article>
+
+          <!-- ===== Plano Pro ===== -->
+          <article class="plan reveal">
+            <span class="plan__icon"><i data-lucide="crown"></i></span>
+            <h3 class="plan__name">Pro</h3>
+            <p class="plan__from">a partir de</p>
+            <p class="plan__price">R$ 989<span class="plan__period">/mês</span></p>
+            <p class="plan__onboarding">+ onboarding</p>
+            <ul class="plan__features">
+              <li><i data-lucide="check"></i> 1 Número</li>
+              <li><i data-lucide="check"></i> 1 Gestor</li>
+              <li><i data-lucide="check"></i> 10 Atendentes</li>
+              <li><i data-lucide="check"></i> 500 pushs</li>
+              <li><i data-lucide="check"></i> Proton Teams</li>
+              <li><i data-lucide="check"></i> Módulo Campanha</li>
+            </ul>
+            <!-- [TROCAR WHATSAPP] -->
+            <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--outline plan__cta" target="_blank" rel="noopener">Começar Agora</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- DEPOIMENTOS                                                     -->
+    <!-- ============================================================= -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Depoimentos</span>
+          <h2 class="section__title">Quem usa, recomenda</h2>
+        </div>
+
+        <div class="testimonials">
+          <!-- [DEPOIMENTOS] substitua por depoimentos reais -->
+          <figure class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>"Centralizamos tudo em um número só e a conversão disparou. O atendimento ficou muito mais ágil."</blockquote>
+            <figcaption>
+              <span class="testimonial__avatar" aria-hidden="true">MR</span>
+              <span><strong>Marina Rocha</strong><small>Gestora Comercial • [Empresa]</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>"A IA responde os clientes na hora, mesmo de madrugada. Paramos de perder vendas fora do horário."</blockquote>
+            <figcaption>
+              <span class="testimonial__avatar" aria-hidden="true">CL</span>
+              <span><strong>Carlos Lima</strong><small>Diretor • [Empresa]</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial reveal">
+            <div class="testimonial__stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <blockquote>"Os disparos em massa do Módulo Campanha trouxeram resultados que a gente nunca tinha visto antes."</blockquote>
+            <figcaption>
+              <span class="testimonial__avatar" aria-hidden="true">AS</span>
+              <span><strong>Ana Souza</strong><small>Marketing • [Empresa]</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- FAQ                                                             -->
+    <!-- ============================================================= -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="section__title">Perguntas frequentes</h2>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>O Proton CRM usa a API Oficial do WhatsApp?</span>
+              <i data-lucide="chevron-down" class="accordion__chevron"></i>
+            </button>
+            <div class="accordion__panel" role="region" hidden>
+              <p>Sim. O Proton CRM é integrado à API Oficial do WhatsApp e somos Meta Business Partner, garantindo segurança e estabilidade ao seu número.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Quantos atendentes posso ter?</span>
+              <i data-lucide="chevron-down" class="accordion__chevron"></i>
+            </button>
+            <div class="accordion__panel" role="region" hidden>
+              <p>Depende do plano: o Básico inclui 2 atendentes, o Intermediário 5 e o Pro 10. Precisa de mais? Fale com nosso time para um plano sob medida.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>O que é o onboarding?</span>
+              <i data-lucide="chevron-down" class="accordion__chevron"></i>
+            </button>
+            <div class="accordion__panel" role="region" hidden>
+              <p>É a configuração inicial assistida da plataforma: conexão do número, criação do time e treinamento. É cobrado uma única vez, além da mensalidade.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>O que são os "pushs"?</span>
+              <i data-lucide="chevron-down" class="accordion__chevron"></i>
+            </button>
+            <div class="accordion__panel" role="region" hidden>
+              <p>Pushs são disparos de mensagens ativas para sua base de contatos. O plano Intermediário inclui 300 e o Pro 500 pushs.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Meus dados ficam seguros?</span>
+              <i data-lucide="chevron-down" class="accordion__chevron"></i>
+            </button>
+            <div class="accordion__panel" role="region" hidden>
+              <p>Sim. O Proton CRM está em conformidade com a LGPD e adota práticas de segurança para proteger as conversas e dados da sua empresa.</p>
+            </div>
+          </div>
+
+          <div class="accordion__item reveal">
+            <button class="accordion__trigger" aria-expanded="false">
+              <span>Existe fidelidade?</span>
+              <i data-lucide="chevron-down" class="accordion__chevron"></i>
+            </button>
+            <div class="accordion__panel" role="region" hidden>
+              <p>Os planos têm vigência a partir de 3 meses. Fale com um especialista para conhecer as condições atualizadas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- CTA FINAL                                                       -->
+    <!-- ============================================================= -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta__box reveal">
+          <h2>Pronto para vender mais no WhatsApp?</h2>
+          <p>Comece agora com o Proton CRM e transforme cada conversa em oportunidade.</p>
+          <!-- [TROCAR WHATSAPP] -->
+          <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            Começar Agora
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================= -->
+  <!-- FOOTER                                                          -->
+  <!-- ============================================================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="logo logo--light" aria-label="Proton CRM - Início">
+          <img src="images/PROTON%20-%20ICONE%20-%20BRANCO.png" alt="Proton CRM" class="logo__img" width="34" height="34" />
+          <span class="logo__text">Proton<span class="logo__accent">&nbsp;CRM</span></span>
+        </a>
+        <p class="footer__desc">Atendimento e vendas no WhatsApp com inteligência artificial.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          <!-- [TROCAR WHATSAPP] -->
+          <a href="https://wa.me/55XXXXXXXXXXX" aria-label="WhatsApp" target="_blank" rel="noopener"><i data-lucide="message-circle"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Produto">
+        <h4>Produto</h4>
+        <a href="#recursos">Recursos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">LGPD</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <!-- [TROCAR WHATSAPP] -->
+        <a href="https://wa.me/55XXXXXXXXXXX" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <!-- [TROCAR] e-mail oficial -->
+        <a href="mailto:contato@protoncrm.com.br">contato@protoncrm.com.br</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <!-- [TROCAR] Razão social e CNPJ -->
+      <p>© <span id="year"></span> Proton CRM. Todos os direitos reservados. • CNPJ 00.000.000/0001-00</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
