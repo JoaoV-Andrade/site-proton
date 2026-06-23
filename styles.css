@@ -381,6 +381,25 @@ a:focus-visible, button:focus-visible {
 .feature-card h3 { font-size: 1.18rem; font-weight: 700; margin-bottom: 8px; }
 .feature-card p { color: var(--text-soft); font-size: 0.98rem; }
 
+/* ---- Seção CRM e ChatBot (dois cards lado a lado) ---- */
+.duo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+/* Lista de recursos com check (mesmo estilo dos checks do site) */
+.feature-list {
+  display: flex; flex-direction: column; gap: 12px;
+  margin-top: 18px;
+}
+.feature-list li { display: flex; align-items: center; gap: 10px; font-size: 0.98rem; color: var(--text); }
+.feature-list svg, .feature-list [data-lucide] { color: var(--blue); width: 18px; height: 18px; flex-shrink: 0; }
+.duo-cta { text-align: center; margin-top: 44px; }
+
+@media (max-width: 860px) {
+  .duo-grid { grid-template-columns: 1fr; }
+}
+
 /* ============================================================= */
 /*  COMO FUNCIONA                                                 */
 /* ============================================================= */
