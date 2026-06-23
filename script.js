@@ -130,7 +130,60 @@
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   /* -----------------------------------------------------------
-   *  7. Inicializa os ícones Lucide (CDN)
+   *  7. Busca + filtro por categoria (página de Integrações)
+   *     Só roda se os elementos existirem (guardas).
+   * --------------------------------------------------------- */
+  const grid = document.getElementById('integrationsGrid');
+  const searchInput = document.getElementById('integrationsSearch');
+  const chipsWrap = document.getElementById('filterChips');
+  const emptyMsg = document.getElementById('integrationsEmpty');
+
+  if (grid) {
+    const cards = Array.prototype.slice.call(grid.querySelectorAll('.integration-card'));
+    let activeFilter = 'todas';
+
+    function applyFilters() {
+      const term = (searchInput ? searchInput.value : '').trim().toLowerCase();
+      let visibleCount = 0;
+
+      cards.forEach(function (card) {
+        const category = (card.getAttribute('data-category') || '').toLowerCase();
+        const name = (card.getAttribute('data-name') || '').toLowerCase();
+        const text = (card.textContent || '').toLowerCase();
+
+        const matchesCategory = activeFilter === 'todas' || category === activeFilter;
+        const matchesTerm = !term || name.indexOf(term) !== -1 || text.indexOf(term) !== -1;
+
+        const show = matchesCategory && matchesTerm;
+        card.hidden = !show;
+        if (show) visibleCount++;
+      });
+
+      if (emptyMsg) emptyMsg.hidden = visibleCount !== 0;
+    }
+
+    if (chipsWrap) {
+      const chips = Array.prototype.slice.call(chipsWrap.querySelectorAll('.filter-chip'));
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter') || 'todas';
+          chips.forEach(function (c) {
+            const isActive = c === chip;
+            c.classList.toggle('is-active', isActive);
+            c.setAttribute('aria-pressed', String(isActive));
+          });
+          applyFilters();
+        });
+      });
+    }
+
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
+  }
+
+  /* -----------------------------------------------------------
+   *  8. Inicializa os ícones Lucide (CDN)
    * --------------------------------------------------------- */
   window.addEventListener('load', function () {
     if (window.lucide && typeof window.lucide.createIcons === 'function') {

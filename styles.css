@@ -14,6 +14,7 @@
   --text: #0E1726;           /* texto escuro                                 */
   --text-soft: #5B6675;      /* texto secundário                            */
   --border: #E6E9EE;         /* borda suave                                  */
+  --green: #16A34A;          /* verde de confirmação (checks de recursos)    */
 
   /* ---- Gradiente de marca ---- */
   --grad: linear-gradient(135deg, #2A45FF 0%, #1D34D0 100%);
@@ -657,4 +658,193 @@ a:focus-visible, button:focus-visible {
   .hero__title { font-size: 1.9rem; }
   .btn--lg { width: 100%; }
   .hero__ctas { flex-direction: column; }
+}
+
+/* ============================================================= */
+/*  PÁGINA DE INTEGRAÇÕES                                         */
+/*  (componentes específicos — mesmas variáveis/tokens da marca)  */
+/* ============================================================= */
+
+/* Item de menu ativo (página atual) */
+.nav__link.is-active { color: var(--blue); background: var(--light); }
+.mobile-menu__link.is-active { color: var(--blue); background: var(--light); }
+
+/* ---- Hero da página (variação centralizada do hero) ---- */
+.page-hero {
+  position: relative;
+  padding: 72px 0 64px;
+  text-align: center;
+  background:
+    radial-gradient(60% 50% at 80% 0%, rgba(36, 62, 255, 0.12), transparent 70%),
+    radial-gradient(50% 45% at 5% 20%, rgba(36, 62, 255, 0.10), transparent 70%);
+  overflow: hidden;
+}
+.page-hero__inner { max-width: 760px; margin: 0 auto; }
+.page-hero__title {
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  margin-top: 4px;
+}
+.page-hero__subtitle {
+  margin: 22px auto 0;
+  max-width: 600px;
+  font-size: 1.15rem;
+  color: var(--text-soft);
+}
+.page-hero__ctas {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 14px; margin-top: 34px;
+}
+
+/* ---- Barra de busca + filtros ---- */
+.integrations-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.integrations-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1 1 280px;
+  max-width: 380px;
+}
+.integrations-search [data-lucide] {
+  position: absolute;
+  left: 16px;
+  width: 18px; height: 18px;
+  color: var(--text-soft);
+  pointer-events: none;
+}
+.integrations-search__input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.98rem;
+  color: var(--text);
+  padding: 13px 18px 13px 44px;
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-pill);
+  transition: border-color .18s ease, box-shadow .18s ease;
+}
+.integrations-search__input::placeholder { color: var(--text-soft); }
+.integrations-search__input:focus {
+  outline: none;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 4px rgba(36, 62, 255, 0.12);
+}
+
+.filter-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter-chip {
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  color: var(--text-soft);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color .15s ease, background .15s ease, border-color .15s ease, transform .15s ease;
+}
+.filter-chip:hover { color: var(--blue); border-color: var(--blue); transform: translateY(-1px); }
+.filter-chip.is-active {
+  background: var(--grad);
+  color: var(--white);
+  border-color: transparent;
+  box-shadow: 0 6px 18px rgba(36, 62, 255, 0.28);
+}
+
+/* ---- Grade de cards de integração ---- */
+.integrations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.integration-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+  transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+}
+.integration-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: transparent; }
+.integration-card[hidden] { display: none; }
+
+.integration-card__logo {
+  display: grid; place-items: center;
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(36,62,255,0.12), rgba(29,52,208,0.12));
+  color: var(--blue);
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+.integration-card__logo img { width: 32px; height: 32px; object-fit: contain; }
+
+/* Selo "Popular" — mesmo estilo gradiente dos selos da home (.plan__badge) */
+.integration-card__badge {
+  position: absolute;
+  top: 22px; right: 22px;
+  background: var(--grad);
+  color: var(--white);
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  padding: 5px 13px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.integration-card__name { font-size: 1.18rem; font-weight: 700; margin-bottom: 2px; }
+.integration-card__category {
+  color: var(--blue);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 12px;
+}
+.integration-card__desc { color: var(--text-soft); font-size: 0.96rem; }
+
+/* Lista de recursos com check verde */
+.integration-card__features {
+  display: flex; flex-direction: column; gap: 10px;
+  margin-top: 18px;
+}
+.integration-card__features li {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.92rem; color: var(--text);
+}
+.integration-card__features svg,
+.integration-card__features [data-lucide] {
+  color: var(--green); width: 18px; height: 18px; flex-shrink: 0;
+}
+
+/* Estado vazio da busca/filtro */
+.integrations-empty {
+  text-align: center;
+  color: var(--text-soft);
+  font-size: 1.05rem;
+  margin-top: 16px;
+}
+.integrations-empty a { color: var(--blue); font-weight: 700; }
+.integrations-empty a:hover { text-decoration: underline; }
+
+/* ---- Responsivo da página de integrações ---- */
+@media (max-width: 1024px) {
+  .integrations-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 860px) {
+  .integrations-toolbar { flex-direction: column; align-items: stretch; }
+  .integrations-search { max-width: none; }
+  .filter-chips { justify-content: center; }
+}
+@media (max-width: 600px) {
+  .integrations-grid { grid-template-columns: 1fr; }
+  .page-hero { padding: 56px 0 48px; }
 }

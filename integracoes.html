@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ====== SEO ====== -->
+  <title>Integrações — Proton CRM | Conecte suas ferramentas favoritas</title>
+  <meta name="description" content="Conecte o Proton CRM às ferramentas que seu time já usa: CRMs, pagamentos, marketing, ERP e atendimento. Centralize tudo no WhatsApp com integrações nativas." />
+  <meta name="theme-color" content="#243EFF" />
+  <link rel="icon" type="image/png" href="images/PROTON%20-%20ICONE.png" />
+
+  <!-- ====== Open Graph / Social ====== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Integrações — Proton CRM" />
+  <meta property="og:description" content="Conecte o Proton CRM às ferramentas que seu time já usa: CRMs, pagamentos, marketing, ERP e atendimento." />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content="images/PROTON%20CRM%20-%20LOGO%202.png" />
+  <meta property="og:url" content="https://protoncrm.com.br/integracoes.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- ====== Fontes (Google Fonts, display=swap) ====== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ====== Ícones (Lucide via CDN) ====== -->
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ============================================================= -->
+  <!-- NAVBAR  (mesmo componente da home — links apontam p/ index)    -->
+  <!-- ============================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="logo" aria-label="Proton CRM - Início">
+        <img src="images/PROTON%20-%20ICONE.png" alt="Proton CRM" class="logo__img" width="34" height="34" />
+        <span class="logo__text">Proton<span class="logo__accent">&nbsp;CRM</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <ul class="nav__list" id="navList">
+          <li><a href="index.html#inicio" class="nav__link">Início</a></li>
+          <li><a href="index.html#recursos" class="nav__link">Recursos</a></li>
+          <li><a href="integracoes.html" class="nav__link is-active" aria-current="page">Integrações</a></li>
+          <li><a href="index.html#como-funciona" class="nav__link">Como funciona</a></li>
+          <li><a href="index.html#planos" class="nav__link">Planos</a></li>
+          <li><a href="index.html#faq" class="nav__link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <!-- [TROCAR WHATSAPP] -->
+        <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary btn--sm" target="_blank" rel="noopener">Começar Agora</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Menu mobile -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Navegação mobile">
+        <a href="index.html#inicio" class="mobile-menu__link">Início</a>
+        <a href="index.html#recursos" class="mobile-menu__link">Recursos</a>
+        <a href="integracoes.html" class="mobile-menu__link is-active" aria-current="page">Integrações</a>
+        <a href="index.html#como-funciona" class="mobile-menu__link">Como funciona</a>
+        <a href="index.html#planos" class="mobile-menu__link">Planos</a>
+        <a href="index.html#faq" class="mobile-menu__link">FAQ</a>
+        <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary mobile-menu__cta" target="_blank" rel="noopener">Começar Agora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================= -->
+    <!-- HERO DA PÁGINA                                                  -->
+    <!-- ============================================================= -->
+    <section class="page-hero" id="topo">
+      <div class="container page-hero__inner reveal">
+        <span class="badge-pill">
+          <span class="badge-pill__dot"></span>
+          Integrações nativas e via API
+        </span>
+        <!-- [COPY OFICIAL] Headline da página de integrações -->
+        <h1 class="page-hero__title">
+          Conecte o Proton CRM às <span class="text-gradient">ferramentas que seu time já usa</span>
+        </h1>
+        <p class="page-hero__subtitle">
+          Una seu CRM, pagamentos, marketing, ERP e canais de atendimento em um só lugar. Centralize as conversas no WhatsApp e deixe os dados fluírem automaticamente entre os sistemas.
+        </p>
+        <div class="page-hero__ctas">
+          <!-- [TROCAR WHATSAPP] -->
+          <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            Começar Agora
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#catalogo" class="btn btn--ghost btn--lg">Ver integrações</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- CATÁLOGO DE INTEGRAÇÕES (busca + filtro + grade)               -->
+    <!-- ============================================================= -->
+    <section class="section section--alt" id="catalogo">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Catálogo</span>
+          <h2 class="section__title">Explore as integrações disponíveis</h2>
+          <p class="section__subtitle">Busque pelo nome ou filtre por categoria para encontrar a conexão ideal para o seu negócio.</p>
+        </div>
+
+        <!-- Barra de busca + filtros por categoria -->
+        <div class="integrations-toolbar reveal">
+          <div class="integrations-search">
+            <i data-lucide="search" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="integrationsSearch"
+              class="integrations-search__input"
+              placeholder="Buscar integração..."
+              aria-label="Buscar integração pelo nome"
+            />
+          </div>
+
+          <div class="filter-chips" id="filterChips" role="group" aria-label="Filtrar integrações por categoria">
+            <button type="button" class="filter-chip is-active" data-filter="todas" aria-pressed="true">Todas</button>
+            <button type="button" class="filter-chip" data-filter="marketing" aria-pressed="false">Marketing &amp; Vendas</button>
+            <button type="button" class="filter-chip" data-filter="crm" aria-pressed="false">CRM</button>
+            <button type="button" class="filter-chip" data-filter="pagamentos" aria-pressed="false">Pagamentos</button>
+            <button type="button" class="filter-chip" data-filter="erp" aria-pressed="false">ERP</button>
+            <button type="button" class="filter-chip" data-filter="beleza" aria-pressed="false">Beleza</button>
+            <button type="button" class="filter-chip" data-filter="saude" aria-pressed="false">Saúde</button>
+            <button type="button" class="filter-chip" data-filter="dev" aria-pressed="false">Desenvolvedores</button>
+          </div>
+        </div>
+
+        <!-- Grade responsiva de cards de integração -->
+        <!-- [LOGOS] Cada card usa um placeholder de imagem nomeado em assets/integracoes/.
+             Adicione o logo oficial de cada empresa nesse caminho (ex.: assets/integracoes/rdstation.svg)
+             mantendo o <img> dentro de .integration-card__logo. Para voltar a um ícone,
+             use: <span class="integration-card__logo"><i data-lucide="nome"></i></span> -->
+        <div class="integrations-grid" id="integrationsGrid">
+
+          <!-- 1) RD Station ===== Marketing & Vendas ===== -->
+          <article class="integration-card reveal" data-category="marketing" data-name="RD Station">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/rdstation.png" alt="Logo RD Station" width="32" height="32" /></span>
+            <h3 class="integration-card__name">RD Station</h3>
+            <p class="integration-card__category">Marketing &amp; Vendas</p>
+            <p class="integration-card__desc">Integre sua automação de marketing com o atendimento via WhatsApp para conversões mais eficientes.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> Lead scoring</li>
+              <li><i data-lucide="check"></i> Fluxos de nutrição</li>
+              <li><i data-lucide="check"></i> Segmentação avançada</li>
+              <li><i data-lucide="check"></i> Conversões automáticas</li>
+            </ul>
+          </article>
+
+          <!-- 2) Pipedrive ===== CRM de Vendas ===== -->
+          <article class="integration-card reveal" data-category="crm" data-name="Pipedrive">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/pipedrive.png" alt="Logo Pipedrive" width="32" height="32" /></span>
+            <h3 class="integration-card__name">Pipedrive</h3>
+            <p class="integration-card__category">CRM de Vendas</p>
+            <p class="integration-card__desc">Acompanhe seu pipeline de vendas e nunca perca uma oportunidade de fechamento.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> Pipeline visual</li>
+              <li><i data-lucide="check"></i> Atividades automáticas</li>
+              <li><i data-lucide="check"></i> Previsão de vendas</li>
+              <li><i data-lucide="check"></i> Relatórios de performance</li>
+            </ul>
+          </article>
+
+          <!-- 3) Trinks ===== Gestão de Beleza ===== -->
+          <article class="integration-card reveal" data-category="beleza" data-name="Trinks">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/trinks.png" alt="Logo Trinks" width="32" height="32" /></span>
+            <h3 class="integration-card__name">Trinks</h3>
+            <p class="integration-card__category">Gestão de Beleza</p>
+            <p class="integration-card__desc">Sistema completo para salões de beleza e clínicas de estética integrado ao WhatsApp.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> Agendamento online</li>
+              <li><i data-lucide="check"></i> Gestão de clientes</li>
+              <li><i data-lucide="check"></i> Controle financeiro</li>
+              <li><i data-lucide="check"></i> Marketing automatizado</li>
+            </ul>
+          </article>
+
+          <!-- 4) Conexa ===== Telemedicina ===== -->
+          <article class="integration-card reveal" data-category="saude" data-name="Conexa">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/conexa.png" alt="Logo Conexa" width="32" height="32" /></span>
+            <h3 class="integration-card__name">Conexa</h3>
+            <p class="integration-card__category">Telemedicina</p>
+            <p class="integration-card__desc">Plataforma de saúde digital integrada para agendamentos e atendimento via WhatsApp.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> Teleconsultas</li>
+              <li><i data-lucide="check"></i> Prontuário digital</li>
+              <li><i data-lucide="check"></i> Agendamento online</li>
+              <li><i data-lucide="check"></i> Notificações automáticas</li>
+            </ul>
+          </article>
+
+          <!-- 5) Asaas ===== Pagamentos ===== -->
+          <article class="integration-card reveal" data-category="pagamentos" data-name="Asaas">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/asaas.png" alt="Logo Asaas" width="32" height="32" /></span>
+            <h3 class="integration-card__name">Asaas</h3>
+            <p class="integration-card__category">Pagamentos</p>
+            <p class="integration-card__desc">Automatize cobranças e recebimentos integrados ao seu fluxo de atendimento no WhatsApp.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> Cobrança automática</li>
+              <li><i data-lucide="check"></i> Boletos e Pix</li>
+              <li><i data-lucide="check"></i> Régua de cobrança</li>
+              <li><i data-lucide="check"></i> Relatórios financeiros</li>
+            </ul>
+          </article>
+
+          <!-- 6) Bling ===== ERP & Gestão ===== -->
+          <article class="integration-card reveal" data-category="erp" data-name="Bling">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/bling.png" alt="Logo Bling" width="32" height="32" /></span>
+            <h3 class="integration-card__name">Bling</h3>
+            <p class="integration-card__category">ERP &amp; Gestão</p>
+            <p class="integration-card__desc">Sistema de gestão empresarial completo integrado ao atendimento via WhatsApp.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> Controle de estoque</li>
+              <li><i data-lucide="check"></i> Emissão de notas</li>
+              <li><i data-lucide="check"></i> Gestão de pedidos</li>
+              <li><i data-lucide="check"></i> Financeiro integrado</li>
+            </ul>
+          </article>
+
+          <!-- 7) API e Webhook ===== Desenvolvedores ===== -->
+          <article class="integration-card reveal" data-category="dev" data-name="API e Webhook">
+            <span class="integration-card__badge">Popular</span>
+            <span class="integration-card__logo"><img src="assets/integracoes/api-webhook.svg" alt="API e Webhook" width="32" height="32" /></span>
+            <h3 class="integration-card__name">API e Webhook</h3>
+            <p class="integration-card__category">Desenvolvedores</p>
+            <p class="integration-card__desc">Conecte qualquer sistema ao seu atendimento via WhatsApp através de nossa API REST e webhooks em tempo real.</p>
+            <ul class="integration-card__features">
+              <li><i data-lucide="check"></i> API REST completa</li>
+              <li><i data-lucide="check"></i> Webhooks em tempo real</li>
+              <li><i data-lucide="check"></i> Documentação detalhada</li>
+              <li><i data-lucide="check"></i> Autenticação segura</li>
+            </ul>
+          </article>
+
+          <!-- [ADICIONAR MAIS] Copie um <article> acima, ajuste data-category,
+               data-name, logo, nome, categoria, descrição e recursos. -->
+
+        </div>
+
+        <!-- Estado vazio (exibido quando a busca/filtro não retorna resultados) -->
+        <p class="integrations-empty" id="integrationsEmpty" hidden>
+          Nenhuma integração encontrada. Tente outro termo ou
+          <a href="#cta-integracao">fale com a gente</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================= -->
+    <!-- CTA FINAL  (mesmo padrão da home)                              -->
+    <!-- ============================================================= -->
+    <section class="final-cta" id="cta-integracao">
+      <div class="container">
+        <div class="final-cta__box reveal">
+          <h2>Não encontrou sua integração?</h2>
+          <p>Fale com a gente: avaliamos novas conexões e integramos via API o que o seu negócio precisa.</p>
+          <!-- [TROCAR WHATSAPP] -->
+          <a href="https://wa.me/55XXXXXXXXXXX" class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+            Falar com especialista
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================= -->
+  <!-- FOOTER  (mesmo componente da home — links apontam p/ index)    -->
+  <!-- ============================================================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--light" aria-label="Proton CRM - Início">
+          <img src="images/PROTON%20-%20ICONE%20-%20BRANCO.png" alt="Proton CRM" class="logo__img" width="34" height="34" />
+          <span class="logo__text">Proton<span class="logo__accent">&nbsp;CRM</span></span>
+        </a>
+        <p class="footer__desc">Atendimento e vendas no WhatsApp com inteligência artificial.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+          <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          <!-- [TROCAR WHATSAPP] -->
+          <a href="https://wa.me/55XXXXXXXXXXX" aria-label="WhatsApp" target="_blank" rel="noopener"><i data-lucide="message-circle"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer__col" aria-label="Produto">
+        <h4>Produto</h4>
+        <a href="index.html#recursos">Recursos</a>
+        <a href="integracoes.html">Integrações</a>
+        <a href="index.html#como-funciona">Como funciona</a>
+        <a href="index.html#planos">Planos</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+        <a href="#">LGPD</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Contato</h4>
+        <!-- [TROCAR WHATSAPP] -->
+        <a href="https://wa.me/55XXXXXXXXXXX" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <!-- [TROCAR] e-mail oficial -->
+        <a href="mailto:contato@protoncrm.com.br">contato@protoncrm.com.br</a>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <!-- [TROCAR] Razão social e CNPJ -->
+      <p>© <span id="year"></span> Proton CRM. Todos os direitos reservados. • CNPJ 00.000.000/0001-00</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
