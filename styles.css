@@ -354,6 +354,25 @@ a:focus-visible, button:focus-visible {
 }
 .logo-placeholder:hover { opacity: 1; }
 
+/* Clientes (perfis do Instagram) */
+.client-logo {
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  width: 120px; text-align: center;
+  color: var(--text-soft); text-decoration: none;
+  transition: color .2s ease, transform .2s ease;
+}
+.client-logo img {
+  width: 64px; height: 64px; border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border);
+  filter: grayscale(1);
+  opacity: .8;
+  transition: filter .2s ease, opacity .2s ease, border-color .2s ease;
+}
+.client-logo span { font-size: 0.82rem; font-weight: 600; line-height: 1.25; }
+.client-logo:hover { color: var(--text); transform: translateY(-3px); }
+.client-logo:hover img { filter: grayscale(0); opacity: 1; border-color: var(--blue); }
+
 /* ============================================================= */
 /*  RECURSOS                                                      */
 /* ============================================================= */
@@ -523,6 +542,13 @@ a:focus-visible, button:focus-visible {
 }
 .plan__features li { display: flex; align-items: center; gap: 10px; font-size: 0.98rem; color: var(--text); }
 .plan__features svg, .plan__features [data-lucide] { color: var(--blue); width: 18px; height: 18px; flex-shrink: 0; }
+
+/* Item de feature com título + descrição */
+.plan__features li.plan__feature--detail { align-items: flex-start; }
+.plan__feature--detail > div { display: flex; flex-direction: column; gap: 3px; }
+.plan__feature--detail strong { font-weight: 700; line-height: 1.3; }
+.plan__feature--detail span { font-size: 0.84rem; color: var(--text-soft); line-height: 1.45; }
+.plan--featured .plan__feature--detail span { color: #aeb8c4; }
 
 .plan__cta { width: 100%; }
 
