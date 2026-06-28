@@ -1254,6 +1254,229 @@ a:focus-visible, button:focus-visible {
   transform: translateY(-2px);
 }
 
+/* ============================================================= */
+/*  PÁGINA DE INDICAÇÕES                                          */
+/* ============================================================= */
+
+/* ---- Recompensas ---- */
+.ind-rewards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  max-width: 820px;
+  margin: 0 auto 28px;
+}
+
+.ind-reward-card {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.ind-reward-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+
+.ind-reward-card--featured {
+  background: var(--dark);
+  border-color: rgba(110, 134, 255, 0.5);
+  box-shadow: var(--shadow-glow);
+}
+.ind-reward-card--featured:hover { transform: translateY(-4px); box-shadow: 0 24px 64px rgba(36,62,255,0.40); }
+
+.ind-reward-card__badge {
+  position: absolute;
+  top: -13px; left: 50%; transform: translateX(-50%);
+  background: var(--grad);
+  color: var(--white);
+  font-weight: 800; font-size: 0.78rem; letter-spacing: 0.03em;
+  padding: 6px 16px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.ind-reward-card__icon {
+  display: grid; place-items: center;
+  width: 52px; height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(36,62,255,0.12), rgba(29,52,208,0.12));
+  color: var(--blue);
+  margin-bottom: 18px;
+}
+.ind-reward-card--featured .ind-reward-card__icon {
+  background: linear-gradient(135deg, rgba(110,134,255,0.22), rgba(36,62,255,0.22));
+  color: var(--blue-light);
+}
+.ind-reward-card__icon [data-lucide] { width: 24px; height: 24px; }
+
+.ind-reward-card__level {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 10px;
+}
+.ind-reward-card--featured .ind-reward-card__level { color: var(--blue-light); }
+
+.ind-reward-card__amount {
+  font-size: clamp(3rem, 7vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--blue);
+  margin-bottom: 18px;
+}
+.ind-reward-card--featured .ind-reward-card__amount {
+  background: linear-gradient(135deg, #8DA0FF 0%, #3A54FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.ind-reward-card__pct {
+  font-size: 2.2rem;
+}
+
+.ind-reward-card__desc {
+  font-size: 0.97rem;
+  color: var(--text-soft);
+  line-height: 1.65;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+.ind-reward-card--featured .ind-reward-card__desc { color: #aeb8c4; }
+.ind-reward-card__desc strong { color: var(--text); font-weight: 700; }
+.ind-reward-card--featured .ind-reward-card__desc strong { color: var(--white); }
+
+.ind-reward-card__items {
+  display: flex; flex-direction: column; gap: 10px;
+}
+.ind-reward-card__items li {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 0.93rem; font-weight: 600;
+  color: var(--text);
+}
+.ind-reward-card--featured .ind-reward-card__items li { color: #c4ccd6; }
+.ind-reward-card__items [data-lucide] { color: var(--blue); width: 17px; height: 17px; flex-shrink: 0; }
+.ind-reward-card--featured .ind-reward-card__items [data-lucide] { color: var(--blue-light); }
+
+.ind-rewards__note {
+  display: flex; align-items: flex-start; gap: 10px;
+  max-width: 820px; margin: 0 auto;
+  padding: 16px 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-soft);
+  line-height: 1.55;
+}
+.ind-rewards__note [data-lucide] { color: var(--blue); flex-shrink: 0; width: 18px; height: 18px; margin-top: 2px; }
+
+/* ---- Steps ---- */
+.ind-steps { grid-template-columns: repeat(4, 1fr); }
+
+/* ---- Formulário ---- */
+.ind-form {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 48px 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.ind-form__fieldset {
+  border: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ind-form__legend {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 16px;
+  padding: 0;
+  letter-spacing: -0.01em;
+}
+
+.ind-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.ind-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ind-form__label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text);
+}
+.ind-form__label span { color: var(--blue); }
+
+.ind-form__input {
+  font-family: var(--font);
+  font-size: 0.97rem;
+  color: var(--text);
+  background: var(--light);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 13px 16px;
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+  width: 100%;
+}
+.ind-form__input::placeholder { color: var(--text-soft); }
+.ind-form__input:focus {
+  outline: none;
+  border-color: var(--blue);
+  background: var(--white);
+  box-shadow: 0 0 0 4px rgba(36, 62, 255, 0.10);
+}
+
+.ind-form__textarea { resize: vertical; min-height: 110px; }
+
+.ind-form__submit {
+  width: 100%;
+  justify-content: center;
+  font-size: 1.05rem;
+  padding: 16px;
+}
+
+.ind-form__note {
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--text-soft);
+  margin-top: -12px;
+}
+.ind-form__note span { color: var(--blue); }
+
+/* ---- Responsivo indicações ---- */
+@media (max-width: 860px) {
+  .ind-rewards { grid-template-columns: 1fr; max-width: 480px; }
+  .ind-steps { grid-template-columns: repeat(2, 1fr); }
+  .ind-form { padding: 32px 24px; }
+  .ind-form__row { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .ind-steps { grid-template-columns: 1fr; }
+  .ind-form { padding: 24px 18px; }
+}
+
 /* ---- Responsivo contato ---- */
 @media (max-width: 1024px) {
   .contact-grid { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
